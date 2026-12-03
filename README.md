@@ -18,4 +18,10 @@ AI agents forget things or remember wrong things, and nobody can see why.
 - How it behaves as the data grows
 
 ## Status
-Day 2: plan written. Next: build the first version in Python and SQL.
+Day 2: plan written. Next: build the first version in Python and SQL. 
+## How it will work
+1. A fact comes in, for example "User lives in Delhi".
+2. The tool saves it in a database table with the user, the time and where it came from.
+3. If a new fact disagrees with an old one ("User lives in Pune"), it flags the conflict for a human to check.
+4. When asked, it finds the facts that match the question and returns the newest, most relevant one.
+5. Every save, flag and lookup is written to an audit log.
