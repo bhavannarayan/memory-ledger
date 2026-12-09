@@ -12,7 +12,7 @@ AI agents forget things or remember wrong things, and nobody can see why.
 - Flag a new fact that conflicts with an old one, for a human to check
 - Keep a log of every change (audit log)
 
-## What I will measure
+## What I wil measure
 - Speed (how long a lookup takes)
 - Accuracy (does it return the right fact)
 - How it behaves as the data grows
