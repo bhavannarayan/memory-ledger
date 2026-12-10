@@ -5,8 +5,8 @@ A small memory tool for AI agents that remembers facts, flags conflicts and keep
 ## The problem
 AI agents forget things or remember wrong things, and nobody can see why.
 
-## What it will d
- - Remember facts for each user and keep them saved (persistence)
+## What it will do
+- Remember facts for each user and keep them saved (persistence)
 - Find the right memory later (retrieval)
 - Pick the most relevant one (relevance)
 - Flag a new fact that conflicts with an old one, for a human to check
