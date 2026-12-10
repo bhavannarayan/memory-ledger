@@ -17,7 +17,7 @@ AI agents forget things or remember wrong things, and nobody can see why.
 - Accuracy (does it return the right fact)
 - How it behaves as the data grows
 
-## Status
+## Statu
 Day 2: plan written. Next: build the first version in Python and SQL. 
 ## How it will work
 1. A fact comes in, for example "User lives in Delhi".
