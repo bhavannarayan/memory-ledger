@@ -2,7 +2,7 @@
 A small memory tool for AI agents that remembers facts, flags conflicts and keeps an audit log
 
 ## The problem
-AI agents forget things or remember wrong things, and nobody can see why
+AI agets forget things or remember wrong things, and nobody can see why
 
 ## What it will do
 - Remember facts for each user and keep them saved (persistence)
