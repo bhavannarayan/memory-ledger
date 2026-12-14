@@ -1,5 +1,5 @@
 # memory-ledger
-A small memory tool for AI agents that remembers facts, flags conflicts and keeps an audit log
+A small memory tool for AI agents that remembers facts, flags conflicts and keeps an audit lof
 
 ## The problem
 AI agents forget things or remember wrong things, and nobody can see why
