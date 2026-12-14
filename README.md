@@ -13,7 +13,7 @@ AI agents forget things or remember wrong things, and nobody can see why
 
 ## What I will measure
 - Speed (how long a lookup takes)
-- Accuracy (does it return the right fact0
+- Accuracy (does it return the right fact)
 - How it behaves as the data grows
 
 ## Status
