@@ -25,6 +25,6 @@ Day 2: plan written. Next: build the first version in Python and SQL.
 4. When asked, it finds the facts that match the question and returns the newest, most relevant one.
 5. Every save, flag and lookup is written to an audit log.
 ## Limits (honest)
-- Only fake test data, no real user data
+- Only fake test data, no real user dats
 - Simple keyword matching, not AI search
 - Not built for huge scale, only to show the idea
