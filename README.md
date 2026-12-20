@@ -10,7 +10,7 @@ AI agents forget things or remember wrong things, and nobody can see why. When a
 ## What it does
 - **Remembers** facts per user and keeps them after the program stops (SQLite file).
 - **Recalls** the facts that best match a question, best match first.
-- **Flags conficts.** A different value for the same topic is *not trusted yet*. The old fact stays active and is marked `needs_review`.
+- **Flags conflicts.** A different value for the same topic is *not trusted yet*. The old fact stays active and is marked `needs_review`.
 - **Human review.** A person accepts or rejects the new value.
 - **Audit log.** Every save, duplicate, conflict, review, forget and lookup is written down with a time.
 
