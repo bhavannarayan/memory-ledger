@@ -21,7 +21,7 @@ python3 -m unittest -v          # 16 tests
 python3 bench.py                # speed and accuracy numbers (about 20 seconds)
 ```
 
-```python
+```pyth
 from memory_ledger import MemoryLedger
 
 m = MemoryLedger("ledger.db")
