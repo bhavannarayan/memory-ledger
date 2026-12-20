@@ -1,4 +1,4 @@
-# memory-ledger
+# memory-ledgerr
 
 A small memory tool for AI agents. It remembers facts about each user, flags new facts that disagree with old ones, lets a human decide, and keeps an audit log of everything.
 
