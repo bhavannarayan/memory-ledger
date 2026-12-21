@@ -5,7 +5,7 @@ A small memory tool for AI agents. It remembers facts about each user, flags new
 Python and SQLite only. Nothing to install.
 
 ## The problem
-AI agents forget things or remember wrong things, and nobody can see why. When a user says one thing today and something different tomorrow, an agent that simply overwrites the old fact can be silently wrong, and there is no record of how it got there.
+AI agents forget things or remember wrong things, and nobody can see why. When a user says one thing today and something different tomorrow, an agent that simply overwrites the old fact can be silently wrong, and there is no record of how it got ther
 
 ## What it does
 - **Remembers** facts per user and keeps them after the program stops (SQLite file).
